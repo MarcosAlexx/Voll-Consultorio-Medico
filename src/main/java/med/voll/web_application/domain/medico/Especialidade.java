@@ -4,6 +4,7 @@ public enum Especialidade {
 
     ORTOPEDIA,
     CARDIOLOGIA,
+    PNEUMOLOGISTA,
     GINECOLOGIA,
     DERMATOLOGIA
 
